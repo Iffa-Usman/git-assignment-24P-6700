@@ -1,0 +1,9 @@
+
+# Ignore compiled Java files
+*.class
+
+# Ignore environment files
+.env
+
+# Ignore macOS system files
+.DS_Store
